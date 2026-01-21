@@ -1,0 +1,12 @@
+data_name: KDD19
+model_name: gpt-4o
+# number of agents
+num_agents: 15
+# maximum number of tokens for search result `
+max_result_token: 100000
+# maximum number of tokens for webpage text content
+max_content_token: 100000
+# list of api keys for LLM API
+api_keys:
+save_log_dir: KDD19
+num_combine: 3
